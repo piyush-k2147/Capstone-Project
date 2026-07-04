@@ -1,0 +1,18 @@
+# Environment variables
+.env
+erc_agent/.env
+*.env
+
+# Python caching
+__pycache__/
+*/__pycache__/
+*.pyc
+
+# ADK state and databases
+.adk/
+*/.adk/
+sessions/*.db
+
+# IDE or local configurations
+.vscode/
+.idea/
