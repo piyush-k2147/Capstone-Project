@@ -34,10 +34,10 @@ graph TD
     User([User Prompt]) --> PG[Prompt Guard: Injection Check]
     PG --> Val[Validator: Input Checking]
     Val --> SessionManager[Memory Manager: Session State]
-    SessionManager --> Coord[Coordinator Agent (Root)]
+    SessionManager --> Coord["Coordinator Agent (Root)"]
     
     subgraph Multi-Agent Workgroup
-        Coord --> |Asynchronous Tool call| Responder[Responder Agent (Sub-Agent)]
+        Coord --> |Asynchronous Tool call| Responder["Responder Agent (Sub-Agent)"]
     end
     
     subgraph Custom MCP Server (FastMCP)
