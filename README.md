@@ -40,7 +40,7 @@ graph TD
         Coord --> |Asynchronous Tool call| Responder["Responder Agent (Sub-Agent)"]
     end
     
-    subgraph Custom MCP Server (FastMCP)
+    subgraph "Custom MCP Server (FastMCP)"
         weather_tool[weather_tool]
         shelter_tool[shelter_tool]
         resource_tool[resource_tool]
